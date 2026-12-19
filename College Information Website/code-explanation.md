@@ -1,4 +1,4 @@
-# Rungta International Skills University – HTML5 Code Explanation
+# Rungta International Skills University –
 
 A straightforward breakdown of everything included in the provided `index.html` file.
 
